@@ -1,0 +1,6 @@
+Weak selections for closed discrete sets that cannot be extended
+
+This repository contains three definitions (IsSelection, HasSelection, finiteFamily)
+copied unchanged from Formal Conjectures, https://github.com/google-deepmind/formal-conjectures,
+file FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean,
+Copyright 2026 The Formal Conjectures Authors, Apache License, Version 2.0.
