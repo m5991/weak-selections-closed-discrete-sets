@@ -72,7 +72,8 @@ disconnected" in the sense of the survey is `TotallySeparatedSpace` in Mathlib.
 
 **The copies of Erdős space.** The space of the sets A ⊂ ℕ with Σ 1/(n + 1) < ∞ is known as the harmonic
 Erdős space. It is homeomorphic to complete Erdős space (J. J. Dijkstra 2005). That its nonempty clopen
-subsets are unbounded goes back to P. Erdős (1940); see Lemma 4.2 and Example 4.18 in the paper of
+subsets are unbounded goes back to P. Erdős (1940); for the space see Example 4.18, and
+compare Lemma 4.2, in the paper of
 Dijkstra and van Mill named below.
 
 **Circular triples.** The use of three points that are chosen from each other in a circle, in order to

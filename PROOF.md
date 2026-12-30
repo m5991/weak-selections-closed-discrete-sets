@@ -76,8 +76,9 @@ is separable.
 
 (1) If d(A, B) < 1/(k + 1), then k ∈ A if and only if k ∈ B. So {A ∈ E : k ∈ A} is a clopen set.
 
-This space is known as the *harmonic Erdős space*, see Remark 1. The following lemma is a special case of
-Lemma 4.2 in [DM]; the proof goes back to P. Erdős (1940).
+This space is known as the *harmonic Erdős space*, see Remark 1. The idea of the following
+lemma goes back to P. Erdős (1940); compare Lemma 4.2 in [DM], a lemma of the same kind for a class of such
+spaces. We do not use that lemma; the proof below is complete.
 
 **Lemma 2.** Let U ⊂ E be a clopen set that is bounded, that is, |A| ≤ R for some number R and all A ∈ U.
 Then ∅ ∉ U.
